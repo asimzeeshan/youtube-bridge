@@ -27,7 +27,7 @@ ctranslate2==4.9.1
     # via faster-whisper
 defusedxml==0.7.1
     # via youtube-transcript-api
-fastapi==0.165.0
+fastapi==0.165.1
     # via -r requirements.in
 faster-whisper==1.2.1
     # via -r requirements.in
