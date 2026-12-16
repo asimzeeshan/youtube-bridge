@@ -125,5 +125,5 @@ uvicorn==0.56.0
     # via -r requirements.in
 youtube-transcript-api==1.2.6
     # via -r requirements.in
-yt-dlp==2026.12.6
+yt-dlp==2026.12.12
     # via -r requirements.in
